@@ -1,6 +1,7 @@
 # Assignment Templates (Assignment title here)
 
-This is a template repo which can be used by trainers to use as a template for assignment repos of interns. Assignment description.
+This is a template repo which can be used by trainers to use as a template for assignment repos of interns. Assignment description.<br>
+Please find the questions in questions.md
 
 ## Deadline
 
